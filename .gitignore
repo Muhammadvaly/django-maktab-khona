@@ -1,0 +1,21 @@
+# Virtual Environments
+venv/
+env/
+.env/
+.venv/
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+db.sqlite3
+
+# IDE and Editor configs
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
